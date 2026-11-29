@@ -1,17 +1,17 @@
 # Shelly · Wholesale & distribution report
-_Generated 22 Nov 2026 · demo data unless stated_
+_Generated 29 Nov 2026 · demo data unless stated_
 
 ## Actions
 
 | Priority | Area | Action | $/week | Confirm? |
 |---|---|---|---:|---|
-| P1 | Credit | Put Metro Foods on credit hold until 60+ day balance is cleared ($788) <br><sub>total owed $14,886; $788 is 60+ days overdue (exposure, not a weekly cost)</sub> | +0 | ⏳ D-efe1d9e0 |
-| P1 | Credit | Put Harbour Superette on credit hold until 60+ day balance is cleared ($1,382) <br><sub>total owed $12,816; $1,382 is 60+ days overdue (exposure, not a weekly cost)</sub> | +0 | ⏳ D-c699b918 |
-| P1 | Credit | Put Coast Mart on credit hold until 60+ day balance is cleared ($1,402) <br><sub>total owed $4,993; $1,402 is 60+ days overdue (exposure, not a weekly cost)</sub> | +0 | ⏳ D-6b4e0e34 |
-| P2 | Customer terms | Review terms for North Grocers: minimum order or delivery fee (avg order $18) <br><sub>66 orders in 90 days, margin $144 < cost-to-serve $1,188</sub> | +80 | ⏳ D-dedff5c2 |
-| P2 | Customer terms | Review terms for Kiwi Mart: minimum order or delivery fee (avg order $63) <br><sub>74 orders in 90 days, margin $301 < cost-to-serve $1,332</sub> | +79 | ⏳ D-1f127655 |
-| P2 | Customer terms | Review terms for Kiwi Foods: minimum order or delivery fee (avg order $83) <br><sub>50 orders in 90 days, margin $465 < cost-to-serve $900</sub> | +33 | ⏳ D-b27de00d |
-| P2 | Customer terms | Review terms for Harbour Cafe: minimum order or delivery fee (avg order $219) <br><sub>28 orders in 90 days, margin $477 < cost-to-serve $504</sub> | +2 | ⏳ D-dd49fadc |
+| P1 | Credit | Put Metro Foods on credit hold until 60+ day balance is cleared ($788) <br><sub>total owed $14,886; $788 is 60+ days overdue (exposure, not a weekly cost)</sub> | +0 | ⏳ D-80b69f6a |
+| P1 | Credit | Put Harbour Superette on credit hold until 60+ day balance is cleared ($1,382) <br><sub>total owed $12,816; $1,382 is 60+ days overdue (exposure, not a weekly cost)</sub> | +0 | ⏳ D-841ab1e9 |
+| P1 | Credit | Put Coast Mart on credit hold until 60+ day balance is cleared ($1,402) <br><sub>total owed $4,993; $1,402 is 60+ days overdue (exposure, not a weekly cost)</sub> | +0 | ⏳ D-1a7fc3ff |
+| P2 | Customer terms | Review terms for North Grocers: minimum order or delivery fee (avg order $18) <br><sub>66 orders in 90 days, margin $144 < cost-to-serve $1,188</sub> | +80 | ⏳ D-b8927caa |
+| P2 | Customer terms | Review terms for Kiwi Mart: minimum order or delivery fee (avg order $63) <br><sub>74 orders in 90 days, margin $301 < cost-to-serve $1,332</sub> | +79 | ⏳ D-16edd44d |
+| P2 | Customer terms | Review terms for Kiwi Foods: minimum order or delivery fee (avg order $83) <br><sub>50 orders in 90 days, margin $465 < cost-to-serve $900</sub> | +33 | ⏳ D-cf0ac518 |
+| P2 | Customer terms | Review terms for Harbour Cafe: minimum order or delivery fee (avg order $219) <br><sub>28 orders in 90 days, margin $477 < cost-to-serve $504</sub> | +2 | ⏳ D-5a573a32 |
 | P2 | Service | Lift OTIF from 63% to 90%: find the SKUs causing short shipments <br><sub>short-shipped orders drive credit notes and lost customers</sub> | +0 | auto |
 
 ## Customer profitability (90 days)  (`wholesale.customer_profitability`)
