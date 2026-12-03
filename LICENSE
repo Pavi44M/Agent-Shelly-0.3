@@ -1,21 +1,23 @@
-MIT License
+Copyright (c) 2026 Pavithra Maduranga Bamunu (trading as Axiom Retail).
+All rights reserved.
 
-Copyright (c) 2026 Pavithra Maduranga Bamunu
+This repository is published so that people can view the work as a
+portfolio and demonstration. Viewing the source code and the live demo
+pages is permitted.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+No other rights are granted. Without prior written permission from the
+copyright holder you may not copy, modify, merge, publish, distribute,
+sublicense, sell, or use this code, or any substantial part of it, in
+any product or service, whether commercial or not. This includes using
+it as material to train, fine-tune or prompt artificial intelligence
+systems in order to reproduce it.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Versions of this repository that were earlier released under the MIT
+License remain available under that licence for those versions only.
+Everything committed after 4 December 2026 is covered by this notice.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+To ask for permission or a commercial licence: hello@axiomretail.co.nz
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE SOFTWARE OR ITS USE.

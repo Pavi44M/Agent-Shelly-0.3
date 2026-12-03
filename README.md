@@ -1,7 +1,7 @@
 # Shelly: a personal analytics agent for retail and the businesses around it
 
 ![tests](https://github.com/Pavi44M/Agent-Shelly-0.3/actions/workflows/tests.yml/badge.svg)
-![Python](https://img.shields.io/badge/python-3.11-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green)
+![Python](https://img.shields.io/badge/python-3.11-blue) ![License: All rights reserved](https://img.shields.io/badge/license-all%20rights%20reserved-red)
 
 **[🚀 Launchpad](https://pavi44m.github.io/Agent-Shelly-0.3/launchpad/)** · **[▦ Store Floor (3D)](https://pavi44m.github.io/Agent-Shelly-0.3/store/)** · **[▶ Talk to Shelly (live demo)](https://pavi44m.github.io/Agent-Shelly-0.3/)** · [Tōtara Medical Supply Chain Command](https://pavi44m.github.io/Agent-Shelly-0.3/supply-chain/) · **[⛟ Gateway Warehousing & Transport](https://pavi44m.github.io/Agent-Shelly-0.3/gateway/)** · **[🏙 Shelly Tower](https://pavi44m.github.io/Agent-Shelly-0.3/tower/)** · [Example Excel output](docs/example/) · [Portfolio](https://pavi44m.github.io/pavibamunu)
 
