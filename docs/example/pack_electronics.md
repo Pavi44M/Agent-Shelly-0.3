@@ -1,22 +1,22 @@
 # Shelly · Consumer electronics report
-_Generated 29 Nov 2026 · demo data unless stated_
+_Generated 06 Dec 2026 · demo data unless stated_
 
 ## Actions
 
 | Priority | Area | Action | $/week | Confirm? |
 |---|---|---|---:|---|
-| P2 | Markdown | Don't mark TV model 1 down 30% yet: ask the supplier for price protection or return-to-vendor, or bundle it; cap any markdown at 20% <br><sub>$65,229 at cost, 189 days old; a 30% markdown sells at -11% margin (below cost). Break-even markdown is 22%</sub> | -1,632 | ⏳ D-88997c11 |
-| P2 | Markdown | Mark down TV model 3 by 20% (154 days old) <br><sub>$44,362 at cost ageing; margin after markdown 3%; $/week = margin given up, spread over an 8-week sell-down</sub> | -1,109 | ⏳ D-6f43cd77 |
-| P2 | Markdown | Don't mark TV model 6 down 30% yet: ask the supplier for price protection or return-to-vendor, or bundle it; cap any markdown at 20% <br><sub>$42,021 at cost, 224 days old; a 30% markdown sells at -11% margin (below cost). Break-even markdown is 22%</sub> | -1,049 | ⏳ D-42986340 |
-| P2 | Markdown | Mark down TV model 2 by 20% (168 days old) <br><sub>$37,200 at cost ageing; margin after markdown 3%; $/week = margin given up, spread over an 8-week sell-down</sub> | -930 | ⏳ D-25ab5c88 |
-| P2 | Markdown | Don't mark Tablet model 3 down 30% yet: ask the supplier for price protection or return-to-vendor, or bundle it; cap any markdown at 18% <br><sub>$32,725 at cost, 182 days old; a 30% markdown sells at -14% margin (below cost). Break-even markdown is 20%</sub> | -737 | ⏳ D-38418229 |
-| P2 | Markdown | Mark down Smartphone model 6 by 10% (105 days old) <br><sub>$31,680 at cost ageing; margin after markdown 7%; $/week = margin given up, spread over an 8-week sell-down</sub> | -396 | ⏳ D-3d13dd16 |
-| P2 | Range & stock | Stop reordering TV model 1 and plan a sell-down (15 weeks cover) <br><sub>51 on hand, 14 sold in 4 weeks; ~$29,417 tied up above an 8-week target (holding cost ~0.5%/week)</sub> | -147 | ⏳ D-998decee |
-| P2 | Range & stock | Stop reordering Tablet model 6 and plan a sell-down (40 weeks cover) <br><sub>10 on hand, 1 sold in 4 weeks; ~$6,504 tied up above an 8-week target (holding cost ~0.5%/week)</sub> | -33 | ⏳ D-d8961872 |
-| P2 | Range & stock | Stop reordering Headphones model 6 and plan a sell-down (12 weeks cover) <br><sub>46 on hand, 15 sold in 4 weeks; ~$2,336 tied up above an 8-week target (holding cost ~0.5%/week)</sub> | -12 | ⏳ D-5b377630 |
-| P2 | Range & stock | Stop reordering Soundbar model 6 and plan a sell-down (13 weeks cover) <br><sub>13 on hand, 4 sold in 4 weeks; ~$2,315 tied up above an 8-week target (holding cost ~0.5%/week)</sub> | -12 | ⏳ D-31eedf22 |
-| P2 | Range & stock | Stop reordering Accessory model 6 and plan a sell-down (20 weeks cover) <br><sub>25 on hand, 5 sold in 4 weeks; ~$300 tied up above an 8-week target (holding cost ~0.5%/week)</sub> | -2 | ⏳ D-626506cf |
-| P3 | Attach | Lift accessory attach from 11% towards 25% (bundles, till prompts, staff incentive) <br><sub>39 accessories on 368 devices in 4 weeks</sub> | +390 | ⏳ D-3af2ea28 |
+| P2 | Markdown | Don't mark TV model 1 down 30% yet: ask the supplier for price protection or return-to-vendor, or bundle it; cap any markdown at 20% <br><sub>$65,229 at cost, 189 days old; a 30% markdown sells at -11% margin (below cost). Break-even markdown is 22%</sub> | -1,632 | ⏳ D-1b0ce990 |
+| P2 | Markdown | Mark down TV model 3 by 20% (154 days old) <br><sub>$44,362 at cost ageing; margin after markdown 3%; $/week = margin given up, spread over an 8-week sell-down</sub> | -1,109 | ⏳ D-e404344c |
+| P2 | Markdown | Don't mark TV model 6 down 30% yet: ask the supplier for price protection or return-to-vendor, or bundle it; cap any markdown at 20% <br><sub>$42,021 at cost, 224 days old; a 30% markdown sells at -11% margin (below cost). Break-even markdown is 22%</sub> | -1,049 | ⏳ D-3a54fcb4 |
+| P2 | Markdown | Mark down TV model 2 by 20% (168 days old) <br><sub>$37,200 at cost ageing; margin after markdown 3%; $/week = margin given up, spread over an 8-week sell-down</sub> | -930 | ⏳ D-b842da81 |
+| P2 | Markdown | Don't mark Tablet model 3 down 30% yet: ask the supplier for price protection or return-to-vendor, or bundle it; cap any markdown at 18% <br><sub>$32,725 at cost, 182 days old; a 30% markdown sells at -14% margin (below cost). Break-even markdown is 20%</sub> | -737 | ⏳ D-f7b4dc4f |
+| P2 | Markdown | Mark down Smartphone model 6 by 10% (105 days old) <br><sub>$31,680 at cost ageing; margin after markdown 7%; $/week = margin given up, spread over an 8-week sell-down</sub> | -396 | ⏳ D-e17899e1 |
+| P2 | Range & stock | Stop reordering TV model 1 and plan a sell-down (15 weeks cover) <br><sub>51 on hand, 14 sold in 4 weeks; ~$29,417 tied up above an 8-week target (holding cost ~0.5%/week)</sub> | -147 | ⏳ D-1c344b13 |
+| P2 | Range & stock | Stop reordering Tablet model 6 and plan a sell-down (40 weeks cover) <br><sub>10 on hand, 1 sold in 4 weeks; ~$6,504 tied up above an 8-week target (holding cost ~0.5%/week)</sub> | -33 | ⏳ D-dc867533 |
+| P2 | Range & stock | Stop reordering Headphones model 6 and plan a sell-down (12 weeks cover) <br><sub>46 on hand, 15 sold in 4 weeks; ~$2,336 tied up above an 8-week target (holding cost ~0.5%/week)</sub> | -12 | ⏳ D-4cd14bd3 |
+| P2 | Range & stock | Stop reordering Soundbar model 6 and plan a sell-down (13 weeks cover) <br><sub>13 on hand, 4 sold in 4 weeks; ~$2,315 tied up above an 8-week target (holding cost ~0.5%/week)</sub> | -12 | ⏳ D-be92bca9 |
+| P2 | Range & stock | Stop reordering Accessory model 6 and plan a sell-down (20 weeks cover) <br><sub>25 on hand, 5 sold in 4 weeks; ~$300 tied up above an 8-week target (holding cost ~0.5%/week)</sub> | -2 | ⏳ D-101b3603 |
+| P3 | Attach | Lift accessory attach from 11% towards 25% (bundles, till prompts, staff incentive) <br><sub>39 accessories on 368 devices in 4 weeks</sub> | +390 | ⏳ D-46b00217 |
 | P3 | Pricing | Review Accessory pricing and promotion depth (ASP -7.2% in 26 weeks) <br><sub>price erosion beyond 5% squeezes margin unless volume grows faster</sub> | +0 | auto |
 | P3 | Pricing | Review Headphones pricing and promotion depth (ASP -5.6% in 26 weeks) <br><sub>price erosion beyond 5% squeezes margin unless volume grows faster</sub> | +0 | auto |
 | P3 | Pricing | Review Smartphone pricing and promotion depth (ASP -7.0% in 26 weeks) <br><sub>price erosion beyond 5% squeezes margin unless volume grows faster</sub> | +0 | auto |
