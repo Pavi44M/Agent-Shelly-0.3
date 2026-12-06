@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Shelly — Analytics Agent</title>
 <meta name="author" content="Pavithra Bamunu">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' http://localhost:* http://127.0.0.1:* https://api.anthropic.com; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' http://localhost:* http://127.0.0.1:* https://api.anthropic.com https://cloudflareinsights.com; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="description" content="Shelly: a retail analytics agent you can talk to. Weekly sales digest, forecasts, exceptions and actions for a neighbourhood store.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -130,7 +130,7 @@
     <div class="fld" data-agent="local"><span>Local agent URL (localhost only)</span><input id="localUrl" value="http://localhost:8000/v1/chat/completions" maxlength="200" autocomplete="off"></div>
 
     <h3>Privacy &amp; security</h3>
-    <p class="small">Locked-down page (Content Security Policy): scripts only from this site; network calls only to your own computer (Ollama/OpenJarvis) or the Claude API when you choose them. The LLM gets computed facts only, never raw data. <a href="guide/security.html">Security details</a></p>
+    <p class="small">Locked-down page (Content Security Policy): scripts only from this site, plus Cloudflare's cookie-free visit counter; network calls only to your own computer (Ollama/OpenJarvis) or the Claude API when you choose them, and that visit counter. The LLM gets computed facts only, never raw data. <a href="guide/security.html">Security details</a></p>
     <button type="button" class="pill-btn" id="clearData">Clear all Shelly data from this browser</button>
     <button class="pill-btn" value="ok">Done</button>
   </form>
@@ -276,5 +276,5 @@
 <script src="app.js"></script>
 <script src="data/approvals.js"></script>
 <script src="kit/shelly-kit.js?v=2.6.2" data-page="store" data-base=""></script>
-</body>
+<!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9e5765fd04064d20a55060bb5b387f2c"}'></script><!-- End Cloudflare Web Analytics --></body>
 </html>

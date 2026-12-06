@@ -283,7 +283,7 @@ GUIDES = [
     {
         "slug": "security", "section": None, "title": "Security & privacy",
         "mini": "", "lead": "Built as if it handled real store data: least privilege, human confirmation, audit trails and a locked-down web page.",
-        "glance": ["Content Security Policy: own scripts only; network calls only to localhost and the Claude API",
+        "glance": ["Content Security Policy: own scripts only, plus Cloudflare's cookie-free visit counter; network calls only to localhost, the Claude API and that counter",
                    "API keys are session-only unless you choose 'Remember'; one-click 'Clear all Shelly data'",
                    "Inputs capped and cleaned; LLM calls rate-limited; all output HTML-escaped",
                    "Python: SQL identifiers validated, raw SQL off by default, no path traversal, HTTPS-only connectors, decision imports schema-checked",

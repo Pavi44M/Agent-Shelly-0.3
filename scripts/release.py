@@ -86,6 +86,7 @@ def main(argv=None):
     for b in BUILDERS:
         r = run([sys.executable, f"scripts/{b}.py"], capture_output=True, text=True)
         if r.returncode: print(r.stdout[-800:], r.stderr[-1500:]); sys.exit(f"{b} failed: release stopped (version already bumped; fix and re-run, or git checkout .)")
+    run([sys.executable, "scripts/add_analytics.py"], check=True)   # visit counter on every rebuilt page
     if not a.no_tests:
         print("3 · tests")
         import os

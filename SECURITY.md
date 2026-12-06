@@ -14,7 +14,7 @@ Please open a private report under **Security → Report a vulnerability** on Gi
 | **No secrets in the repo** | Credentials only come from environment variables (`SHELLY_SMTP_*`, `SHELLY_ERP_URL`, `ANTHROPIC_API_KEY`). `.env`, `state/`, `reports/` and `data/real/` are git-ignored. |
 
 ## Web app (docs/)
-- **Content Security Policy:** scripts only from this site (no inline or third-party JS). Network calls only to `localhost` (Ollama/OpenJarvis) and `api.anthropic.com`. `object-src 'none'`, `base-uri 'none'`, `form-action 'none'`, `no-referrer`.
+- **Content Security Policy:** scripts only from this site (no inline JS). The one outside script is Cloudflare Web Analytics, which counts page visits without cookies or cross-site tracking; it is allowed by name and nothing else is. Network calls only to `localhost` (Ollama/OpenJarvis), `api.anthropic.com` and Cloudflare's visit counter (`cloudflareinsights.com`). `object-src 'none'`, `base-uri 'none'`, `form-action 'none'`, `no-referrer`.
 - **Output encoding:** every value is HTML-escaped before rendering, including LLM and agent replies. Markdown is applied only after escaping.
 - **API keys:** kept in `sessionStorage` by default, so they're forgotten when the tab closes. They go to `localStorage` only if you tick "Remember", are format-checked, and are never logged or sent anywhere except the Claude API.
 - **Input limits:** questions are cleaned of control characters and capped at 500 characters. LLM calls are rate-limited (1 per 1.5 s, 40 per hour). Replies are capped at 2,500 characters.

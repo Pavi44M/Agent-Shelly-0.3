@@ -99,3 +99,6 @@ runpy_brain.run_path(str(ROOT / "scripts" / "build_quality.py"), run_name="__mai
 # Launchpad: refresh the figures on docs/launchpad/ (retail numbers change every week)
 import runpy  # noqa: E402
 runpy.run_path(str(ROOT / "scripts" / "build_launchpad.py"), run_name="__main__")
+
+# Visit counts: Cloudflare Web Analytics on every page (scripts/add_analytics.py; no cookies)
+runpy.run_path(str(ROOT / "scripts" / "add_analytics.py"), run_name="__main__")

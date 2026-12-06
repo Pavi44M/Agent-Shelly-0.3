@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; script-src https://static.cloudflareinsights.com; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'self' https://cloudflareinsights.com">
 <meta name="referrer" content="no-referrer">
 <title>Security &amp; privacy · Shelly guide</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -20,7 +20,7 @@
 <header style="padding-top:18px"><span class="tag">Shelly guide</span><h1>Security &amp; privacy</h1>
 <p class="sub">Built as if it handled real store data: least privilege, human confirmation, audit trails and a locked-down web page.</p></header>
 <section><h2>At a glance</h2>
-<ul><li>Content Security Policy: own scripts only; network calls only to localhost and the Claude API</li><li>API keys are session-only unless you choose &#x27;Remember&#x27;; one-click &#x27;Clear all Shelly data&#x27;</li><li>Inputs capped and cleaned; LLM calls rate-limited; all output HTML-escaped</li><li>Python: SQL identifiers validated, raw SQL off by default, no path traversal, HTTPS-only connectors, decision imports schema-checked</li><li>Append-only decision log and SHA-256 hashed validation reports</li></ul>
+<ul><li>Content Security Policy: own scripts only, plus Cloudflare&#x27;s cookie-free visit counter; network calls only to localhost, the Claude API and that counter</li><li>API keys are session-only unless you choose &#x27;Remember&#x27;; one-click &#x27;Clear all Shelly data&#x27;</li><li>Inputs capped and cleaned; LLM calls rate-limited; all output HTML-escaped</li><li>Python: SQL identifiers validated, raw SQL off by default, no path traversal, HTTPS-only connectors, decision imports schema-checked</li><li>Append-only decision log and SHA-256 hashed validation reports</li></ul>
 </section>
 <section><h2>How it works</h2>
 <ol><li>See SECURITY.md in the repository for the full design and known limits.</li><li>Tests in tests/test_security_router.py prove each control.</li></ol>
@@ -32,4 +32,4 @@
 <a class="item" href="decisions.html"><span class="t" style="font-size:17px">Decisions: you stay in charge</span></a><a class="item" href="agents.html"><span class="t" style="font-size:17px">Relevance check &amp; connected agents</span></a>
 </div></section>
 <footer><span><a href="../index.html">← Back to Shelly</a></span><span><a href="index.html">All guides</a></span>
-<span><a href="https://github.com/Pavi44M/Agent-Shelly-0.3">Source on GitHub</a></span><span>Built by <a href="https://pavi44m.github.io/pavibamunu/">Pavithra Bamunu</a></span></footer></div></body></html>
+<span><a href="https://github.com/Pavi44M/Agent-Shelly-0.3">Source on GitHub</a></span><span>Built by <a href="https://pavi44m.github.io/pavibamunu/">Pavithra Bamunu</a></span></footer></div><!-- Cloudflare Web Analytics --><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "9e5765fd04064d20a55060bb5b387f2c"}'></script><!-- End Cloudflare Web Analytics --></body></html>

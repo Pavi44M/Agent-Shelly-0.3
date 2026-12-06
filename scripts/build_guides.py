@@ -101,3 +101,7 @@ for g in GUIDES:
         s = s[:m.end()] + note + s[m.end():]
 p.write_text(s)
 print(f"Wrote {len(GUIDES)} guide pages + index; notes added to index.html")
+
+# Visit counter on the rebuilt guide pages (and any other page that lacks it)
+import runpy  # noqa: E402
+runpy.run_path(str(Path(__file__).resolve().parent / "add_analytics.py"), run_name="__main__")
